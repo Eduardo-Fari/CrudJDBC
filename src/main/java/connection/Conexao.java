@@ -8,7 +8,7 @@ public class Conexao {
 
     private static final String URL = "jdbc:mysql://localhost:3306/loja";
     private static final String USUARIO = "root";
-    private static final String SENHA = "123456"; // Troque pela sua senha
+    private static final String SENHA = "Lud0s"; // Troque pela sua senha
 
     public static Connection conectar() {
 
